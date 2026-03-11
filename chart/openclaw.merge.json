@@ -1,0 +1,30 @@
+{
+  "_comment": "Chart Agent - stock charts, Canvas, tg-canvas Mini App. Merge into C:\\Users\\HP\\.openclaw\\openclaw.json",
+  "agents.list.add": {
+    "id": "chart-agent",
+    "name": "Chart Agent",
+    "workspace": "D:\\OpenClaw\\chart-canvas\\chart",
+    "tools": {
+      "allow": ["web_search", "exec", "message", "read", "write"],
+      "deny": []
+    }
+  },
+  "bindings.add": {
+    "agentId": "chart-agent",
+    "match": {
+      "channel": "telegram",
+      "accountId": "chart"
+    }
+  },
+  "channels.telegram.accounts.chart": {
+    "dmPolicy": "allowlist",
+    "botToken": "8601745604:AAEwh5jag64br5dF5K0YaqPjWalsEnjQ22Y",
+    "allowFrom": [7066309475],
+    "groupPolicy": "allowlist",
+    "streaming": "off",
+    "mediaMaxMb": 20,
+    "actions": {
+      "sendMessage": true
+    }
+  }
+}

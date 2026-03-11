@@ -1,0 +1,1 @@
+node -r dotenv/config bin/tg-canvas.js push --text "Hello World"

@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-tg-canvas",
+  "version": "0.2.5",
+  "description": "Telegram Mini App Canvas for OpenClaw",
+  "main": "server.js",
+  "scripts": {
+    "start": "node -r dotenv/config server.js",
+    "tunnel": "cloudflared tunnel --url http://localhost:3721",
+    "setup-bot": "node scripts/setup-bot.js",
+    "push": "powershell -ExecutionPolicy Bypass -File scripts/push-html.ps1",
+    "clear": "node -r dotenv/config bin/tg-canvas.js clear",
+    "health": "node -r dotenv/config bin/tg-canvas.js health"
+  },
+  "bin": {
+    "tg-canvas": "bin/tg-canvas.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-pty": "^1.1.0",
+    "ws": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

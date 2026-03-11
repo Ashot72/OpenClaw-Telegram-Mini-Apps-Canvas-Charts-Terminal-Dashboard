@@ -1,0 +1,3 @@
+node -r dotenv/config bin/tg-canvas.js push --markdown "# Hello World"
+
+node -r dotenv/config bin/tg-canvas.js push --format markdown --content "@samples/markdown/example.md"

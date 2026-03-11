@@ -34,6 +34,9 @@ cp .env.example .env
 # Install dependencies 
 npm install
 
+# Install cloudflared globally
+npm install -g cloudflared
+
 # Run Cloudflare tunnel for HTTPS (required for Telegram Mini Apps)
 npm run tunnel
 
